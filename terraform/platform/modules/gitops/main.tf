@@ -28,6 +28,7 @@ resource "helm_release" "argocd" {
           "p, role:ci, applications, get, default/fixboard, allow",
           "p, role:ci, applications, sync, default/fixboard, allow",
           "g, ci, role:ci",
+	  "p, role:ci, projects, get, default, allow",
         ])
       }
     }
